@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: back
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shoes_db
+    username: postgres
+    password: mihaadmin
+    driver-class-name: org.postgresql.Driver
